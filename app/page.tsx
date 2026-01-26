@@ -1,112 +1,296 @@
 import React from 'react';
-import { Shield, Lock, Smartphone, ArrowRight } from 'lucide-react'; // Optional: npm install lucide-react
 
-export default function Introduction() {
+export default function Home() {
   return (
-    <div className="max-w-5xl mx-auto px-6 py-12 space-y-16 animate-in fade-in slide-in-from-bottom-4 duration-700">
+    <div className="space-y-24 animate-in fade-in slide-in-from-bottom-4 duration-700">
 
-      {/* Hero Section */}
-      <header className="space-y-6">
-
-        <h1 className="text-5xl font-display font-extrabold tracking-tight text-slate-900 sm:text-6xl">
-          Secret Eye Home (SE Home)
-        </h1>
-        <p className="text-xl text-slate-600 leading-relaxed max-w-3xl font-light">
-          Welcome to <span className="text-slate-900 font-medium">Secret Eye Home (SE Home)</span>.
-          Our mission is to provide peace of mind through intelligent safety monitoring and
-          state-of-the-art telematics technology.
-        </p>
-      </header>
-
-      {/* Feature Highlights Grid */}
-      <section className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300">
-          <div className="w-12 h-12 bg-indigo-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <Shield className="text-white w-6 h-6" />
-          </div>
-          <h3 className="text-lg font-display font-bold text-slate-900">Safety First</h3>
-          <p className="mt-2 text-slate-600 text-sm leading-relaxed">
-            Real-time insights and essential safety features designed to keep you protected.
+      {/* TERMS AND CONDITIONS */}
+      <section className="space-y-12">
+        <header className="space-y-4 border-b border-slate-200 pb-8">
+          <h1 className="text-4xl font-display font-extrabold text-black sm:text-5xl uppercase">
+            TERMS AND CONDITIONS
+          </h1>
+          <p className="text-lg text-black max-w-2xl">
+            SecretEye Telematics Pvt Ltd • Last Updated: 26 January 2026
           </p>
-        </div>
+        </header>
 
-        <div className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300">
-          <div className="w-12 h-12 bg-emerald-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <Lock className="text-white w-6 h-6" />
-          </div>
-          <h3 className="text-lg font-display font-bold text-slate-900">Privacy Driven</h3>
-          <p className="mt-2 text-slate-600 text-sm leading-relaxed">
-            Transparent data policies with user-controlled permissions at every step.
-          </p>
-        </div>
+        <div className="prose prose-slate prose-lg text-black">
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Definitions</h3>
+              <ul className="list-disc pl-5 space-y-1">
+                <li><strong>"App"</strong> refers to the SE Home mobile application.</li>
+                <li><strong>"Company"</strong> refers to SecretEye Telematics Pvt Ltd.</li>
+                <li><strong>"User"</strong> refers to any individual accessing or using the App.</li>
+              </ul>
+            </div>
 
-        <div className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300">
-          <div className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <Smartphone className="text-white w-6 h-6" />
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Eligibility & Age Requirements</h3>
+              <p>The App is rated 4+ and may be accessed by minors solely under parental or legal guardian supervision.</p>
+              <p>Account creation, consent management, and payments must be conducted by individuals aged 18 years or above.</p>
+              <p>Parents or legal guardians accept full legal responsibility for minors added to their accounts.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Scope of Services</h3>
+              <p>SE Home is a connectivity and location-based safety assistance tool.</p>
+              <p>Services include live location sharing, SOS alerts, family tracking, and in-app messaging.</p>
+              <p>The Company does not guarantee uninterrupted service, accuracy, or safety outcomes.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Emergency & No-Assumption Disclaimer</h3>
+              <p>SE Home is not a law-enforcement, emergency response, medical, or rescue service.</p>
+              <p>Users acknowledge that reliance on the App does not replace contacting local emergency services.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">User Consent & Lawful Use</h3>
+              <p>Users must obtain explicit, informed consent before tracking any individual.</p>
+              <p>Use of the App for harassment, stalking, surveillance, or unlawful activity is strictly prohibited.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Location Accuracy & Technical Limitations</h3>
+              <p>Location data accuracy depends on GPS, device hardware, operating systems, network connectivity, and third-party services.</p>
+              <p>Delays, inaccuracies, or service interruptions may occur and are outside the Company’s control.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Third-Party Services & Dependencies</h3>
+              <p>The App integrates with third-party services such as mapping providers, telecom networks, and app marketplaces.</p>
+              <p>The Company disclaims liability arising from failures or interruptions of such third-party services.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Subscriptions, Billing & Taxes</h3>
+              <p>SE Home operates on a freemium model with optional paid yearly subscriptions denominated in INR.</p>
+              <p>Subscriptions auto-renew unless cancelled before the billing period ends.</p>
+              <p>Applicable taxes may be charged as per Indian law.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">No Refund Policy</h3>
+              <p>All subscription fees are non-refundable once activated, irrespective of usage.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Indemnification</h3>
+              <p>Users agree to indemnify and hold harmless the Company, its directors, officers, and employees from claims arising from misuse, violation of laws, or breach of these Terms.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Force Majeure</h3>
+              <p>The Company shall not be liable for delays or failures caused by events beyond reasonable control including natural disasters, governmental actions, internet outages, or system failures.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Limitation of Liability</h3>
+              <p>To the fullest extent permitted by law, the Company’s total liability shall not exceed the subscription fees paid by the User in the preceding twelve months.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Suspension & Termination</h3>
+              <p>The Company may suspend or terminate access without notice to protect legal, operational, or security interests.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Arbitration & Dispute Resolution</h3>
+              <p>Disputes shall be resolved through arbitration seated in Jaipur, Rajasthan, in accordance with Indian arbitration laws.</p>
+              <p>Courts shall have jurisdiction solely for enforcement of arbitral awards.</p>
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-black mb-2">Governing Law & Jurisdiction</h3>
+              <p>These Terms shall be governed by Indian law.</p>
+              <p>Exclusive jurisdiction lies with courts of Jaipur, Rajasthan, India.</p>
+            </div>
           </div>
-          <h3 className="text-lg font-display font-bold text-slate-900">Modern Stack</h3>
-          <p className="mt-2 text-slate-600 text-sm leading-relaxed">
-            Built for reliability and performance across all modern mobile and web devices.
-          </p>
         </div>
       </section>
 
-      {/* Detailed Content Section */}
-      <div className="prose prose-slate prose-lg max-w-none">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-          <div className="space-y-6 text-slate-600">
-            <p className="text-lg leading-relaxed">
-              Developed by <a href="https://www.secreteye.co.in/" target="_blank" rel="noopener noreferrer" className="font-semibold text-slate-900 underline decoration-indigo-500/30 hover:text-indigo-600 transition-colors">SecretEye Telematics Pvt Ltd</a>,
-              SE Home bridges the gap between digital security and physical safety.
-            </p>
-            <p>
-              The app provides real-time insights and subscription-based services that
-              prioritize user experience without compromising on security. Whether you're
-              tracking assets or monitoring home safety, the interface is designed to be
-              intuitive and dependable.
-            </p>
+      <hr className="border-slate-200" />
+
+      {/* PRIVACY POLICY */}
+      <section className="space-y-12">
+        <header className="space-y-4 border-b border-slate-200 pb-8">
+          <h1 className="text-4xl font-display font-extrabold text-black sm:text-5xl">
+            Policies
+          </h1>
+          <p className="text-lg text-black max-w-2xl">
+            Please read our policies carefully. These documents govern your relationship with SecretEye Telematics Pvt Ltd and the SE Home application.
+          </p>
+        </header>
+
+        {/* Privacy Policy */}
+        <div id="privacy" className="space-y-6">
+          <div className="flex items-center gap-3">
+            <div className="h-8 w-1 bg-indigo-600 rounded-full"></div>
+            <div>
+              <h2 className="text-2xl font-display font-bold text-black uppercase">PRIVACY POLICY</h2>
+              <p className="text-sm text-black">SecretEye Telematics Pvt Ltd • Last Updated: 26 January 2026</p>
+            </div>
           </div>
+          <div className="prose prose-slate prose-lg text-black">
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Information Collected</h3>
+                <p>
+                  Personal data may include name, phone number, email address, live GPS location, limited historical GPS location, and device identifiers.
+                </p>
+              </div>
 
-          <aside className="bg-white rounded-2xl p-8 text-slate-900 border border-black">
-            <h3 className="text-xl font-display font-bold text-slate-900 mb-4 flex items-center gap-2">
-              <span className="w-2 h-2 bg-indigo-600 rounded-full animate-pulse"></span>
-              Security Commitment
-            </h3>
-            <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              "User data is handled responsibly, with transparent policies on collection and retention.
-              Sensitive permissions are only accessed with explicit consent."
-            </p>
-            <ul className="space-y-3 text-sm border-t border-slate-200 pt-6">
-              <li className="flex items-center gap-3">
-                <div className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
-                End-to-end encrypted sessions
-              </li>
-              <li className="flex items-center gap-3">
-                <div className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
-                Revocable location permissions
-              </li>
-              <li className="flex items-center gap-3">
-                <div className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
-                GDPR & Data Privacy compliant
-              </li>
-            </ul>
-          </aside>
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Legal Basis for Processing</h3>
+                <p>
+                  Data is processed based on user consent and legitimate business interests related to safety, connectivity, and service delivery.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Location Data Processing</h3>
+                <p className="mb-2">
+                  Location data is collected only with explicit user permission and such permission may be revoked at any time through device or application settings.
+                </p>
+                <p>
+                  In addition to live location, SE Home may store limited GPS location history for safety, operational, troubleshooting, and service improvement purposes. Location history is retained only for a limited duration and is not stored indefinitely.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Data Storage & Security Measures</h3>
+                <p>
+                  The Company employs reasonable administrative, technical, and physical safeguards to protect personal data. However, no system is completely secure and absolute protection cannot be guaranteed.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Data Sharing & Disclosure</h3>
+                <p>
+                  The Company does not sell personal data. Data may be disclosed to government or law enforcement authorities when legally required.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Data Retention & Deletion</h3>
+                <p>
+                  Data is retained only as necessary for service provision. Upon account deletion, personal data, including location history, is deleted within up to 30 days unless retention is legally mandated.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Children’s Privacy</h3>
+                <p>
+                  The App is rated 4+. Data of minors is processed solely under parental or legal guardian consent and control.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Limitation of Liability</h3>
+                <p>
+                  The Company shall not be liable for data breaches occurring beyond the scope of reasonable security controls.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
 
-      {/* Navigation Footer */}
-      <footer className="pt-12 border-t border-slate-200">
-        <a
-          href="/installation"
-          className="group flex flex-col items-end space-y-2 no-underline"
-        >
-          <span className="text-sm text-slate-500">Next Step</span>
-          <span className="flex items-center gap-2 text-xl font-bold text-indigo-600 group-hover:text-indigo-700 transition-colors">
-            Installation Guide
-            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-          </span>
-        </a>
-      </footer>
+        {/* Subscription & Refund Policy */}
+        <div id="subscription-refund" className="space-y-6 pt-8 border-t border-slate-100">
+          <div className="flex items-center gap-3">
+            <div className="h-8 w-1 bg-emerald-600 rounded-full"></div>
+            <div>
+              <h2 className="text-2xl font-display font-bold text-black uppercase">SUBSCRIPTION & REFUND POLICY</h2>
+              <p className="text-sm text-black">SE Home – by SecretEye Telematics Pvt Ltd • Last Updated: 26 January 2026</p>
+            </div>
+          </div>
+          <div className="prose prose-slate prose-lg text-black">
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Subscription Plans</h3>
+                <p>
+                  SE Home offers free and paid subscription plans. Paid subscriptions provide access to premium features for a specified duration, as displayed within the application.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Billing & Payments</h3>
+                <p>
+                  Subscription fees are charged in advance through authorized app marketplaces or payment gateways. All prices are displayed within the app and may be subject to applicable taxes.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Auto-Renewal</h3>
+                <p>
+                  Subscriptions may automatically renew at the end of the billing period unless cancelled by the user before the renewal date. Users are responsible for managing auto-renewal through their respective app store.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Cancellation of Subscription</h3>
+                <p>
+                  Users may cancel their subscription at any time via the app marketplace from which the subscription was purchased. Cancellation will stop future billing, but access to subscribed features will continue until the end of the current paid period.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Refund Policy</h3>
+                <p>
+                  All subscription payments are final and non-refundable once a subscription is activated. No refunds or credits will be provided for partial usage, unused subscription time, early cancellation, or failure to use the service.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Suspension or Termination</h3>
+                <p>
+                  SE Home reserves the right to suspend or terminate access to subscription services without refund in case of misuse, violation of terms, or unlawful activity.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Policy Updates</h3>
+                <p>
+                  This policy may be updated from time to time. Continued use of SE Home after any updates constitutes acceptance of the revised policy.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Contact Information</h3>
+                <p>
+                  For subscription-related questions, please contact: <a href="mailto:teams@secreteye.co.in" className="text-indigo-600 hover:underline">teams@secreteye.co.in</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Shipping Policy */}
+        <div id="shipping" className="space-y-6 pt-8 border-t border-slate-100">
+          <div className="flex items-center gap-3">
+            <div className="h-8 w-1 bg-blue-600 rounded-full"></div>
+            <div>
+              <h2 className="text-2xl font-display font-bold text-black uppercase">SHIPPING POLICY</h2>
+              <p className="text-sm text-black">SecretEye Telematics Pvt Ltd • Last Updated: 26 January 2026</p>
+            </div>
+          </div>
+          <div className="prose prose-slate prose-lg text-black">
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-bold text-black mb-2">Current Offering</h3>
+                <p>
+                  SE Home does not sell or ship physical products at present.
+                </p>
+                <p className="mt-2">
+                  Any future hardware offerings will be governed by updated policies.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

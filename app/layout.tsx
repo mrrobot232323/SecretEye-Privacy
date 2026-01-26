@@ -1,21 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
-import { Navbar } from "./components/Navbar";
-import { Sidebar } from "./components/Sidebar";
 import "./globals.css";
-
-const onest = localFont({
-  src: "../assests/fonts/Onest-Regular.woff2",
-  variable: "--font-onest",
-  display: "swap",
-});
-
-const geologica = localFont({
-  src: "../assests/fonts/Geologica_Cursive-Bold.woff2",
-  variable: "--font-geologica",
-  display: "swap",
-});
 
 const inter = localFont({
   src: "../assests/fonts/Inter_28pt-Regular.woff2",
@@ -37,20 +23,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${onest.variable} ${geologica.variable} ${inter.variable}`}>
-      <body className="font-sans antialiased bg-white text-slate-900">
-        <div className="flex min-h-screen flex-col">
-          <Navbar />
-          <div className="flex flex-1">
-            {/* Sidebar */}
-            {/* Sidebar */}
-            <Sidebar />
-
-            {/* Main Content */}
-            <main className="flex-1 max-w-5xl mx-auto p-8 md:px-12 md:py-10">
-              {children}
-            </main>
-          </div>
+    <html lang="en" className={`${inter.variable}`}>
+      <body className="antialiased bg-white text-black" style={{ fontFamily: 'var(--font-inter)' }}>
+        <div className="flex min-h-screen flex-col bg-white">
+          <main className="flex-1 max-w-4xl mx-auto p-6 md:p-12 w-full">
+            {children}
+          </main>
         </div>
       </body>
     </html>

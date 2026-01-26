@@ -1,65 +1,112 @@
-import Image from "next/image";
+import React from 'react';
+import { Shield, Lock, Smartphone, ArrowRight } from 'lucide-react'; // Optional: npm install lucide-react
 
-export default function Home() {
+export default function Introduction() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="max-w-5xl mx-auto px-6 py-12 space-y-16 animate-in fade-in slide-in-from-bottom-4 duration-700">
+
+      {/* Hero Section */}
+      <header className="space-y-6">
+
+        <h1 className="text-5xl font-display font-extrabold tracking-tight text-slate-900 sm:text-6xl">
+          Secret Eye Home (SE Home)
+        </h1>
+        <p className="text-xl text-slate-600 leading-relaxed max-w-3xl font-light">
+          Welcome to <span className="text-slate-900 font-medium">Secret Eye Home (SE Home)</span>.
+          Our mission is to provide peace of mind through intelligent safety monitoring and
+          state-of-the-art telematics technology.
+        </p>
+      </header>
+
+      {/* Feature Highlights Grid */}
+      <section className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300">
+          <div className="w-12 h-12 bg-indigo-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <Shield className="text-white w-6 h-6" />
+          </div>
+          <h3 className="text-lg font-display font-bold text-slate-900">Safety First</h3>
+          <p className="mt-2 text-slate-600 text-sm leading-relaxed">
+            Real-time insights and essential safety features designed to keep you protected.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300">
+          <div className="w-12 h-12 bg-emerald-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <Lock className="text-white w-6 h-6" />
+          </div>
+          <h3 className="text-lg font-display font-bold text-slate-900">Privacy Driven</h3>
+          <p className="mt-2 text-slate-600 text-sm leading-relaxed">
+            Transparent data policies with user-controlled permissions at every step.
+          </p>
         </div>
-      </main>
+
+        <div className="group p-8 rounded-2xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300">
+          <div className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <Smartphone className="text-white w-6 h-6" />
+          </div>
+          <h3 className="text-lg font-display font-bold text-slate-900">Modern Stack</h3>
+          <p className="mt-2 text-slate-600 text-sm leading-relaxed">
+            Built for reliability and performance across all modern mobile and web devices.
+          </p>
+        </div>
+      </section>
+
+      {/* Detailed Content Section */}
+      <div className="prose prose-slate prose-lg max-w-none">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div className="space-y-6 text-slate-600">
+            <p className="text-lg leading-relaxed">
+              Developed by <a href="https://www.secreteye.co.in/" target="_blank" rel="noopener noreferrer" className="font-semibold text-slate-900 underline decoration-indigo-500/30 hover:text-indigo-600 transition-colors">SecretEye Telematics Pvt Ltd</a>,
+              SE Home bridges the gap between digital security and physical safety.
+            </p>
+            <p>
+              The app provides real-time insights and subscription-based services that
+              prioritize user experience without compromising on security. Whether you're
+              tracking assets or monitoring home safety, the interface is designed to be
+              intuitive and dependable.
+            </p>
+          </div>
+
+          <aside className="bg-white rounded-2xl p-8 text-slate-900 border border-black">
+            <h3 className="text-xl font-display font-bold text-slate-900 mb-4 flex items-center gap-2">
+              <span className="w-2 h-2 bg-indigo-600 rounded-full animate-pulse"></span>
+              Security Commitment
+            </h3>
+            <p className="text-slate-600 text-sm leading-relaxed mb-6">
+              "User data is handled responsibly, with transparent policies on collection and retention.
+              Sensitive permissions are only accessed with explicit consent."
+            </p>
+            <ul className="space-y-3 text-sm border-t border-slate-200 pt-6">
+              <li className="flex items-center gap-3">
+                <div className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
+                End-to-end encrypted sessions
+              </li>
+              <li className="flex items-center gap-3">
+                <div className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
+                Revocable location permissions
+              </li>
+              <li className="flex items-center gap-3">
+                <div className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
+                GDPR & Data Privacy compliant
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+
+      {/* Navigation Footer */}
+      <footer className="pt-12 border-t border-slate-200">
+        <a
+          href="/installation"
+          className="group flex flex-col items-end space-y-2 no-underline"
+        >
+          <span className="text-sm text-slate-500">Next Step</span>
+          <span className="flex items-center gap-2 text-xl font-bold text-indigo-600 group-hover:text-indigo-700 transition-colors">
+            Installation Guide
+            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+          </span>
+        </a>
+      </footer>
     </div>
   );
 }

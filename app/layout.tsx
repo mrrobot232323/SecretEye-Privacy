@@ -10,10 +10,10 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Secret Eye Documentation",
-  description: "Documentation for Secret Eye App",
+  title: "Orbee | Privacy & Terms",
+  description: "Privacy Policy, Terms of Service, and Child Safety Standards for Orbee.",
   icons: {
-    icon: "https://www.secreteye.co.in/SecretEyeLogo.svg",
+    icon: "/favicon.ico",
   },
 };
 
